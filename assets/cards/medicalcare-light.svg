@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="200" viewBox="0 0 460 200" role="img" aria-label="MedicalCare+ — MSA 기반 병원 예약 서비스 (Backend)">
+<rect x="0.5" y="0.5" width="459" height="199" rx="14" fill="#ffffff" stroke="#d0d7de"/>
+<circle cx="34" cy="44" r="8" fill="#0a7ea4"/>
+<text x="52" y="52" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="22" font-weight="700" fill="#151a22">MedicalCare+</text>
+<text x="28" y="86" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="14" fill="#57606a">MSA 기반 병원 예약 서비스</text>
+<rect x="28" y="102" width="69" height="24" rx="12" fill="none" stroke="#0a7ea4"/>
+<text x="62" y="118" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="12" font-weight="600" fill="#0a7ea4">Backend</text>
+<rect x="28" y="146" width="95" height="26" rx="6" fill="#f3f5fb"/>
+<text x="75" y="163" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="12" fill="#3e4753">Spring Boot</text>
+<rect x="131" y="146" width="74" height="26" rx="6" fill="#f3f5fb"/>
+<text x="167" y="163" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="12" fill="#3e4753">RabbitMQ</text>
+<rect x="212" y="146" width="74" height="26" rx="6" fill="#f3f5fb"/>
+<text x="249" y="163" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="12" fill="#3e4753">Keycloak</text>
+<rect x="294" y="146" width="53" height="26" rx="6" fill="#f3f5fb"/>
+<text x="320" y="163" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="12" fill="#3e4753">Istio</text>
+<rect x="355" y="146" width="60" height="26" rx="6" fill="#f3f5fb"/>
+<text x="385" y="163" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Apple SD Gothic Neo', 'Malgun Gothic', 'Noto Sans KR', sans-serif" font-size="12" fill="#3e4753">ArgoCD</text>
+</svg>
