@@ -1,9 +1,7 @@
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3452d6,100:7b8ff0&height=180&text=Hello%20👋%20I'm%20SeungJo&animation=fadeIn&fontColor=ffffff&fontSize=50" />
 
-<img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-<img src="https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white"/>
-<a href="mailto:seungjo.eren@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/seungjo-kim-257193385/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>&nbsp;<a href="https://velog.io/@edenriel/posts"><img src="https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white"/></a>&nbsp;<a href="mailto:seungjo.eren@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </div>
 
@@ -35,25 +33,20 @@
 </picture></a>
 </p>
 
-<p align="center"><sub>카드를 누르면 서비스나 조직으로 이동합니다 · Shelfeed 1차(팀): <a href="https://github.com/Project-Shelfeed">Organization</a> · 2차(개인): <a href="https://github.com/SeungJo-02/shelfeed_BackEnd_Advancement">Backend</a> · <a href="https://github.com/SeungJo-02/shelfeed_FrontEnd_Advancement">Frontend</a></sub></p>
-
 ## 🛠️ Tech Stack
 
-<div align="center">
-
-**Frontend**
-
-<img src="https://skillicons.dev/icons?i=react,nextjs,ts" alt="React, Next.js, TypeScript"/>
-
-**Backend**
-
-<img src="https://skillicons.dev/icons?i=rust,kotlin,java,spring,postgres,mysql,redis,kafka,elasticsearch" alt="Rust, Kotlin, Java, Spring Boot, PostgreSQL, MySQL, Redis, Kafka, Elasticsearch"/>
-
-**DevOps**
-
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,grafana,prometheus,vercel" alt="AWS, Docker, Kubernetes, GitHub Actions, Grafana, Prometheus, Vercel"/>
-
-</div>
+<table align="center">
+  <tr>
+    <th>Frontend</th>
+    <th>Backend</th>
+    <th>DevOps</th>
+  </tr>
+  <tr>
+    <td align="center" valign="top"><img src="https://skillicons.dev/icons?i=react,nextjs,ts&perline=3" alt="React, Next.js, TypeScript"/></td>
+    <td align="center" valign="top"><img src="https://skillicons.dev/icons?i=rust,kotlin,java,spring,postgres,mysql,redis,kafka&perline=4" alt="Rust, Kotlin, Java, Spring Boot, PostgreSQL, MySQL, Redis, Kafka"/></td>
+    <td align="center" valign="top"><img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,grafana,prometheus,vercel&perline=4" alt="AWS, Docker, Kubernetes, GitHub Actions, Grafana, Prometheus, Vercel"/></td>
+  </tr>
+</table>
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3452d6,100:7b8ff0&height=100&section=footer" />
