@@ -7,13 +7,26 @@
 
 </div>
 
-## 📌 Projects
+## 📌 Experience & Project
 
 <p align="center">
+<a href="https://korea.time.com/"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/timekorea-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/cards/timekorea-light.svg"/>
+  <img src="assets/cards/timekorea-dark.svg" width="49%" alt="TIME Korea — 미국 TIME지의 첫 아시아 에디션 뉴스·매거진 플랫폼 (Full Stack Intern)"/>
+</picture></a>
 <a href="https://github.com/Monimonitoring"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/monimo-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="assets/cards/monimo-light.svg"/>
   <img src="assets/cards/monimo-dark.svg" width="49%" alt="모니모니터링 — MSA 기반 모니터링 서비스 (팀장 · Backend)"/>
+</picture></a>
+</p>
+
+<p align="center">
+<a href="https://github.com/Project-Shelfeed"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/shelfeed-dark.svg"/>
+  <source media="(prefers-color-scheme: light)" srcset="assets/cards/shelfeed-light.svg"/>
+  <img src="assets/cards/shelfeed-dark.svg" width="49%" alt="Shelfeed — 도서 감상 소셜 미디어 서비스, 1차 팀 · 2차 개인 (Backend · DevOps)"/>
 </picture></a>
 <a href="https://github.com/2026EHTEAMPROJECT"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/cards/medicalcare-dark.svg"/>
@@ -22,20 +35,7 @@
 </picture></a>
 </p>
 
-<p align="center">
-<a href="https://github.com/Project-Shelfeed"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/shelfeed-team-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="assets/cards/shelfeed-team-light.svg"/>
-  <img src="assets/cards/shelfeed-team-dark.svg" width="49%" alt="Shelfeed 1차 (팀) — 도서 감상 소셜 미디어 서비스 (Backend · DevOps)"/>
-</picture></a>
-<a href="https://github.com/SeungJo-02/shelfeed_BackEnd_Advancement"><picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/cards/shelfeed-solo-dark.svg"/>
-  <source media="(prefers-color-scheme: light)" srcset="assets/cards/shelfeed-solo-light.svg"/>
-  <img src="assets/cards/shelfeed-solo-dark.svg" width="49%" alt="Shelfeed 2차 (개인) — 도서 감상 소셜 미디어 서비스 고도화 (Backend · DevOps)"/>
-</picture></a>
-</p>
-
-<p align="center"><sub>카드를 누르면 조직이나 레포로 이동합니다 · Shelfeed 2차: <a href="https://github.com/SeungJo-02/shelfeed_BackEnd_Advancement">Backend</a> · <a href="https://github.com/SeungJo-02/shelfeed_FrontEnd_Advancement">Frontend</a></sub></p>
+<p align="center"><sub>카드를 누르면 서비스나 조직으로 이동합니다 · Shelfeed 1차(팀): <a href="https://github.com/Project-Shelfeed">Organization</a> · 2차(개인): <a href="https://github.com/SeungJo-02/shelfeed_BackEnd_Advancement">Backend</a> · <a href="https://github.com/SeungJo-02/shelfeed_FrontEnd_Advancement">Frontend</a></sub></p>
 
 ## 🛠️ Tech Stack
 
