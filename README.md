@@ -5,7 +5,7 @@
 
 </div>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/experience-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/text/experience-light.svg"/><img src="assets/text/experience-light.svg" height="32" alt="Experience &amp; Project"/></picture></h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/experience-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/text/experience-light.svg"/><img src="assets/text/experience-light.svg" height="29" alt="Experience &amp; Project"/></picture></h2>
 
 <p align="center">
 <a href="https://korea.time.com/"><picture>
@@ -33,7 +33,7 @@
 </picture></a>
 </p>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/techstack-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/text/techstack-light.svg"/><img src="assets/text/techstack-light.svg" height="32" alt="Tech Stack"/></picture></h2>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/techstack-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/text/techstack-light.svg"/><img src="assets/text/techstack-light.svg" height="29" alt="Tech Stack"/></picture></h2>
 
 <div align="center">
   <img src="assets/icons/tech-stack.svg" width="89%" alt="Frontend: React, Next.js, TypeScript / Backend: Rust, Kotlin, Java, Spring Boot, PostgreSQL, MySQL, Redis, Kafka, ClickHouse / DevOps: AWS, Docker, Kubernetes, ArgoCD, GitHub Actions, Grafana, Prometheus, OpenTelemetry, k6, Vercel / Communication &amp; ETC: GitHub, Slack, Notion, Jira, Figma"/>
