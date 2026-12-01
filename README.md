@@ -43,8 +43,14 @@
   </tr>
   <tr>
     <td align="center" valign="top"><img src="https://skillicons.dev/icons?i=react,nextjs,ts&perline=3" alt="React, Next.js, TypeScript"/></td>
-    <td align="center" valign="top"><img src="https://skillicons.dev/icons?i=rust,kotlin,java,spring,postgres,mysql,redis,kafka&perline=4" alt="Rust, Kotlin, Java, Spring Boot, PostgreSQL, MySQL, Redis, Kafka"/></td>
-    <td align="center" valign="top"><img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,grafana,prometheus,vercel&perline=4" alt="AWS, Docker, Kubernetes, GitHub Actions, Grafana, Prometheus, Vercel"/></td>
+    <td align="center" valign="top"><img src="assets/icons/backend.svg" width="273" alt="Rust, Kotlin, Java, Spring Boot, PostgreSQL, MySQL, Redis, Kafka, ClickHouse"/></td>
+    <td align="center" valign="top"><img src="assets/icons/devops.svg" width="273" alt="AWS, Docker, Kubernetes, ArgoCD, GitHub Actions, Grafana, Prometheus, OpenTelemetry, k6, Vercel"/></td>
+  </tr>
+  <tr>
+    <th colspan="3">Communication &amp; ETC</th>
+  </tr>
+  <tr>
+    <td colspan="3" align="center"><img src="assets/icons/communication.svg" height="48" alt="GitHub, Slack, Notion, Jira, Figma"/></td>
   </tr>
 </table>
 
