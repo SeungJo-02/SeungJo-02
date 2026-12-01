@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3452d6,100:7b8ff0&height=180&text=Hello%20👋%20I'm%20SeungJo&animation=fadeIn&fontColor=ffffff&fontSize=50" />
+  <img src="assets/banner.svg" width="100%" alt="Hello! I'm SeungJo — Software Engineer"/>
 
-<a href="https://www.linkedin.com/in/seungjo-kim-257193385/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>&nbsp;<a href="https://velog.io/@edenriel/posts"><img src="https://img.shields.io/badge/Velog-20C997?style=for-the-badge&logo=velog&logoColor=white"/></a>&nbsp;<a href="mailto:seungjo.eren@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
+<a href="https://www.linkedin.com/in/seungjo-kim-257193385/"><img src="assets/text/badge-linkedin.svg" height="32" alt="LinkedIn"/></a>&nbsp;<a href="https://velog.io/@edenriel/posts"><img src="assets/text/badge-velog.svg" height="32" alt="Velog"/></a>&nbsp;<a href="mailto:seungjo.eren@gmail.com"><img src="assets/text/badge-email.svg" height="32" alt="Email"/></a>
 
 </div>
 
-## 📌 Experience & Project
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/experience-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/text/experience-light.svg"/><img src="assets/text/experience-light.svg" height="32" alt="Experience &amp; Project"/></picture></h2>
 
 <p align="center">
 <a href="https://korea.time.com/"><picture>
@@ -33,27 +33,12 @@
 </picture></a>
 </p>
 
-## 🛠️ Tech Stack
-
-<table align="center">
-  <tr>
-    <th>Frontend</th>
-    <th>Backend</th>
-    <th>DevOps</th>
-  </tr>
-  <tr>
-    <td align="center" valign="top"><img src="https://skillicons.dev/icons?i=react,nextjs,ts&perline=3" alt="React, Next.js, TypeScript"/></td>
-    <td align="center" valign="top"><img src="assets/icons/backend.svg" width="273" alt="Rust, Kotlin, Java, Spring Boot, PostgreSQL, MySQL, Redis, Kafka, ClickHouse"/></td>
-    <td align="center" valign="top"><img src="assets/icons/devops.svg" width="273" alt="AWS, Docker, Kubernetes, ArgoCD, GitHub Actions, Grafana, Prometheus, OpenTelemetry, k6, Vercel"/></td>
-  </tr>
-  <tr>
-    <th colspan="3">Communication &amp; ETC</th>
-  </tr>
-  <tr>
-    <td colspan="3" align="center"><img src="assets/icons/communication.svg" height="48" alt="GitHub, Slack, Notion, Jira, Figma"/></td>
-  </tr>
-</table>
+<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/techstack-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/text/techstack-light.svg"/><img src="assets/text/techstack-light.svg" height="32" alt="Tech Stack"/></picture></h2>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3452d6,100:7b8ff0&height=100&section=footer" />
+  <img src="assets/icons/tech-stack.svg" width="89%" alt="Frontend: React, Next.js, TypeScript / Backend: Rust, Kotlin, Java, Spring Boot, PostgreSQL, MySQL, Redis, Kafka, ClickHouse / DevOps: AWS, Docker, Kubernetes, ArgoCD, GitHub Actions, Grafana, Prometheus, OpenTelemetry, k6, Vercel / Communication &amp; ETC: GitHub, Slack, Notion, Jira, Figma"/>
+</div>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffe3ef,50:ece6ff,100:d9efff&height=100&section=footer" />
 </div>
