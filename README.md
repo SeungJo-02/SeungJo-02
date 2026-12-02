@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="assets/banner.svg" width="100%" alt="Hello! I'm SeungJo — Software Engineer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3452d6,100:7b8ff0&height=180&text=Hello%20👋%20I'm%20SeungJo&animation=fadeIn&fontColor=ffffff&fontSize=50" />
 
-<a href="https://www.linkedin.com/in/seungjo-kim-257193385/"><img src="assets/text/badge-linkedin.svg" height="32" alt="LinkedIn"/></a>&nbsp;<a href="https://velog.io/@edenriel/posts"><img src="assets/text/badge-velog.svg" height="32" alt="Velog"/></a>&nbsp;<a href="mailto:seungjo.eren@gmail.com"><img src="assets/text/badge-email.svg" height="32" alt="Email"/></a>
+<a href="https://www.linkedin.com/in/seungjo-kim-257193385/"><img src="https://img.shields.io/badge/LinkedIn-3452d6?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI%2BPHBhdGggZmlsbD0iI2ZmZiIgZD0iTTIwLjQ1IDIwLjQ1aC0zLjU2di01LjU3YzAtMS4zMy0uMDItMy4wNC0xLjg1LTMuMDQtMS44NSAwLTIuMTQgMS40NS0yLjE0IDIuOTR2NS42N0g5LjM1VjloMy40MXYxLjU2aC4wNWMuNDgtLjkgMS42NC0xLjg1IDMuMzctMS44NSAzLjYgMCA0LjI3IDIuMzcgNC4yNyA1LjQ2djYuMjh6TTUuMzQgNy40M2EyLjA2IDIuMDYgMCAxIDEgMC00LjEzIDIuMDYgMi4wNiAwIDAgMSAwIDQuMTN6TTcuMTIgMjAuNDVIMy41NlY5aDMuNTZ2MTEuNDV6TTIyLjIyIDBIMS43N0MuNzkgMCAwIC43NyAwIDEuNzN2MjAuNTRDMCAyMy4yMy43OSAyNCAxLjc3IDI0aDIwLjQ1Yy45OCAwIDEuNzgtLjc3IDEuNzgtMS43M1YxLjczQzI0IC43NyAyMy4yIDAgMjIuMjIgMHoiLz48L3N2Zz4%3D"/></a>&nbsp;<a href="https://velog.io/@edenriel/posts"><img src="https://img.shields.io/badge/Velog-3452d6?style=for-the-badge&logo=velog&logoColor=white"/></a>&nbsp;<a href="mailto:seungjo.eren@gmail.com"><img src="https://img.shields.io/badge/Email-3452d6?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 
 </div>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/experience-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/text/experience-light.svg"/><img src="assets/text/experience-light.svg" height="29" alt="Experience &amp; Project"/></picture></h2>
+## Experience & Project
 
 <p align="center">
 <a href="https://korea.time.com/"><picture>
@@ -33,12 +33,12 @@
 </picture></a>
 </p>
 
-<h2><picture><source media="(prefers-color-scheme: dark)" srcset="assets/text/techstack-dark.svg"/><source media="(prefers-color-scheme: light)" srcset="assets/text/techstack-light.svg"/><img src="assets/text/techstack-light.svg" height="29" alt="Tech Stack"/></picture></h2>
+## Tech Stack
 
 <div align="center">
   <img src="assets/icons/tech-stack.svg" width="89%" alt="Frontend: React, Next.js, TypeScript / Backend: Rust, Kotlin, Java, Spring Boot, PostgreSQL, MySQL, Redis, Kafka, ClickHouse / DevOps: AWS, Docker, Kubernetes, ArgoCD, GitHub Actions, Grafana, Prometheus, OpenTelemetry, k6, Vercel / Communication &amp; ETC: GitHub, Slack, Notion, Jira, Figma"/>
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ffe3ef,50:ece6ff,100:d9efff&height=100&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3452d6,100:7b8ff0&height=100&section=footer" />
 </div>
